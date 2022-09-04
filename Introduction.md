@@ -105,3 +105,13 @@ Linear regression fits a straight line or surface that minimizes the discrepanci
 There are simple linear regression calculators that use a “least squares” method to discover the best-fit line for a set of paired data. 
 
 You then estimate the value of X (dependent variable) from Y (independent variable).
+
+Linear-regression models are relatively simple and provide an easy-to-interpret mathematical formula that can generate predictions.
+
+A linear regression line has an equation of the form Y = a + bX, where X is the explanatory variable and Y is the dependent variable. 
+
+The slope of the line is b, and a is the intercept (the value of y when x = 0).
+
+**Least-Squares Regression**
+
+The most common method for fitting a regression line is the method of least-squares. This method calculates the best-fitting line for the observed data by minimizing the sum of the squares of the vertical deviations from each data point to the line (if a point lies on the fitted line exactly, then its vertical deviation is 0). Because the deviations are first squared, then summed, there are no cancellations between positive and negative values.
