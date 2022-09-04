@@ -61,3 +61,21 @@ Neural networks combine multiple nonlinear processing layers, using simple eleme
 
 
 ### What is a Neural Network?
+
+Neural networks reflect the behavior of the human brain, allowing computer programs to recognize patterns and solve common problems in the fields of AI, machine learning, and deep learning.
+
+Neural networks, also known as artificial neural networks (ANNs) or simulated neural networks (SNNs) are comprised of node layers, containing:
+
+1. An input layer
+2. One or more hidden layers
+3. An output layer. 
+
+Each node, or artificial neuron, connects to another and has an associated weight and threshold. 
+
+If the output of any individual node is above the specified threshold value, that node is activated, sending data to the next layer of the network. Otherwise, no data is passed along to the next layer of the network.
+
+The **deep** in deep learning is just referring to the depth of layers in a neural network. 
+
+A neural network that consists of more than three layers—which would be inclusive of the inputs and the output—can be considered a deep learning algorithm. 
+
+A neural network that only has two or three layers is just a basic neural network.
