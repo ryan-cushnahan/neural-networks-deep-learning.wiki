@@ -4,6 +4,7 @@ It uses computer algorithms that improve their efficiency automatically through 
 
 There are primarily three types of machine learning: 
 
+
 **1. Supervised**
 
 Supervised learning uses labeled data to train machine learning models. In labeled data, the output is already known. The model just needs to map the inputs to the respective outputs. 
@@ -22,6 +23,7 @@ Some of the most popularly used supervised learning algorithms are:
 
 
 
+
 **2. Unsupervised**
 
 Unsupervised learning uses unlabeled data to train machines. Unlabeled data doesn’t have a fixed output variable. The model learns from the data, discovers the patterns and features in the data, and returns the output.
@@ -32,6 +34,8 @@ Some of the common examples of unsupervised learning are:
 * Hierarchical Clustering 
 * DBSCAN 
 * Principal Component Analysis
+
+
 
 
 **3. Reinforcement Learning**
