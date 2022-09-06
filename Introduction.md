@@ -112,6 +112,8 @@ A linear regression line has an equation of the form **Y = mX + c**
 
 The slope of the line is m, and c is the intercept (the value of y when x = 0).
 
+![](C:\Users\jcushnr\Downloads\y_equals_mx_plus_c.png)
+
 **Least-Squares Regression**
 
 The most common method for fitting a regression line is the method of least-squares. This method calculates the best-fitting line for the observed data by minimizing the sum of the squares of the vertical deviations from each data point to the line (if a point lies on the fitted line exactly, then its vertical deviation is 0). Because the deviations are first squared, then summed, there are no cancellations between positive and negative values.
