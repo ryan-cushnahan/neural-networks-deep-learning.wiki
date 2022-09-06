@@ -110,9 +110,16 @@ Linear-regression models are relatively simple and provide an easy-to-interpret 
 
 A linear regression line has an equation of the form **Y = mX + c** 
 
-The slope of the line is m, and c is the intercept (the value of y when x = 0).
 
 ![Equation of a straight line](https://github.com/ryan-cushnahan/neural-networks-deep-learning/blob/main/images/y_equals_mx_plus_c.png)
+
+**Y** is the dependent variable
+
+**X** is the independent variable
+
+**m** is the slope of the line
+
+**c** is the intercept (the value of y when x = 0).
 
 **Least-Squares Regression**
 
