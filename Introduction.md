@@ -84,6 +84,8 @@ A neural network that consists of more than three layers—which would be inclus
 
 A neural network that only has two or three layers is just a basic neural network.
 
+![](https://github.com/ryan-cushnahan/neural-networks-deep-learning/blob/main/images/deep_neural_network.png)
+
 
 ### How do Neural Networks work?
 
