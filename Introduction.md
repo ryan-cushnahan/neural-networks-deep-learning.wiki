@@ -89,6 +89,17 @@ A neural network that only has two or three layers is just a basic neural networ
 
 Think of each individual node as its own **linear regression** model, composed of input data, weights, a bias (or threshold), and an output.
 
+### First of all, what is Regression?
+
+Regression analysis is a form of predictive modelling technique that investigates the relationship between X and Y, where X is the independent variable Y is the dependent variable.
+
+### Types of Regression
+
+There are two types of Regression. 
+
+1. **Linear Regression** used with continuous variables.
+
+2. **Logistic Regression** used with categorical variables.
 
 ### What is Linear Regression?
 
