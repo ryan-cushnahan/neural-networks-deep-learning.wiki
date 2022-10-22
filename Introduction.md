@@ -149,6 +149,8 @@ So basically Linear Regression is a commonly used supervised Machine Learning al
 On the other hand, **Logistic Regression **is another supervised Machine Learning algorithm that helps fundamentally in binary classification (separating discreet values).
 
 
-### What is Linear Regression?
+### What is Logistic Regression?
 
 Logistic regression is an example of supervised learning. It is used to calculate or predict the probability of a binary (yes/no) event occurring.
+
+Although the usage of Linear Regression and Logistic Regression algorithm is completely different, mathematically we can observe that with an additional step we can convert Linear Regression into Logistic Regression.
