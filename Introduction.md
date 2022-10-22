@@ -143,3 +143,12 @@ A linear regression line has an equation of the form **Y = mX + c**
 **Least-Squares Regression**
 
 The most common method for fitting a regression line is the method of least-squares. This method calculates the best-fitting line for the observed data by minimizing the sum of the squares of the vertical deviations from each data point to the line (if a point lies on the fitted line exactly, then its vertical deviation is 0). Because the deviations are first squared, then summed, there are no cancellations between positive and negative values.
+
+So basically Linear Regression is a commonly used supervised Machine Learning algorithm that predicts continuous values. It assumes that there is a linear relationship present between dependent and independent variables. In simple words, it finds the best fitting line/plane that describes two or more variables. 
+
+On the other hand, **Logistic Regression **is another supervised Machine Learning algorithm that helps fundamentally in binary classification (separating discreet values).
+
+
+### What is Linear Regression?
+
+Logistic regression is an example of supervised learning. It is used to calculate or predict the probability of a binary (yes/no) event occurring.
