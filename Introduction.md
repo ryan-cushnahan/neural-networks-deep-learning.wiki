@@ -2,6 +2,12 @@
 Machine Learning is an application of Artificial Intelligence that enables systems to learn from vast volumes of data and solve specific problems. 
 It uses computer algorithms that improve their efficiency automatically through experience.
 
+### So what is Artificial Intelligence?
+ - The ability of a digital computer or computer-controlled robot to perform tasks commonly associated with intelligent beings.
+
+ - The theory and development of computer systems able to perform tasks normally requiring human intelligence, such as visual perception, speech recognition, decision-making, and translation between languages.
+
+
 There are primarily three types of machine learning: 
 
 
