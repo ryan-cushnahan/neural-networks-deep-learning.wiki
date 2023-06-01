@@ -7,10 +7,10 @@ This is a learning algorithm that you use when the output labels Y in a supervis
 Given an input feature vector X maybe corresponding to an image that you want to recognize as either a cat picture or not a cat picture, you want an algorithm that can output a prediction, which we'll call **Y hat**, which is your estimate of Y.
 
 
-**Where did logistic regression come from?**
+### Where did logistic regression come from?
 Logistic regression is a statistical technique that originated from the field of statistics and was developed in the early 20th century. The logistic regression model was first introduced by David Cox in 1958, but it was later refined and popularized by several statisticians and researchers.
 
-**Why is is called logistic regression?**
+### Why is is called logistic regression?
 Logistic regression is named as such because it uses the logistic function (also known as the sigmoid function) to model the relationship between the predictor variables and the probability of a binary outcome. 
 
 **And what about 'regression' ?**
