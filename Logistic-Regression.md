@@ -13,7 +13,7 @@ Logistic regression is a statistical technique that originated from the field of
 ### Why is is called logistic regression?
 Logistic regression is named as such because it uses the logistic function (also known as the sigmoid function) to model the relationship between the predictor variables and the probability of a binary outcome. 
 
-**And what about 'regression' ?**
+### And what about 'regression' ?
 The term "regression" comes from the field of statistics, where it refers to the modelling of relationships between variables. 
 In the case of logistic regression, it is used to estimate the relationship between the predictor variables and the **log-odds** of the binary outcome.
 
