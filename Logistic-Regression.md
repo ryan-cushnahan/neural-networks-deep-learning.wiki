@@ -17,5 +17,6 @@ Logistic regression is named as such because it uses the logistic function (also
 The term "regression" comes from the field of statistics, where it refers to the modelling of relationships between variables. 
 In the case of logistic regression, it is used to estimate the relationship between the predictor variables and the **log-odds** of the binary outcome.
 
+### What do you mean by **log-odds** ?
 
 
