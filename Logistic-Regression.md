@@ -18,5 +18,8 @@ The term "regression" comes from the field of statistics, where it refers to the
 In the case of logistic regression, it is used to estimate the relationship between the predictor variables and the **log-odds** of the binary outcome.
 
 ### What do you mean by **log-odds** ?
+This is basically the logarithm of the odds of the dependent event occurring.
+This concept is central to logistic regression and is used to transform the linear combination of the predictor variables into a form that can model the probability of the binary outcome.
+
 
 
