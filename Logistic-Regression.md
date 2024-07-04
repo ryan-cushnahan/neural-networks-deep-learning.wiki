@@ -21,5 +21,7 @@ In the case of logistic regression, it is used to estimate the relationship betw
 This is basically the logarithm of the odds of the dependent event occurring.
 This concept is central to logistic regression and is used to transform the linear combination of the predictor variables into a form that can model the probability of the binary outcome.
 
+![](https://github.com/ryan-cushnahan/neural-networks-deep-learning/blob/main/images/log_odds.png)
+
 
 
