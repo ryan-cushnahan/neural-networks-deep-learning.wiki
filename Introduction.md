@@ -146,7 +146,7 @@ The most common method for fitting a regression line is the method of least-squa
 
 So basically Linear Regression is a commonly used supervised Machine Learning algorithm that predicts continuous values. It assumes that there is a linear relationship present between dependent and independent variables. In simple words, it finds the best fitting line/plane that describes two or more variables. 
 
-On the other hand, **Logistic Regression ** is another supervised Machine Learning algorithm that helps fundamentally in binary classification (separating discreet values).
+On the other hand, **Logistic Regression** is another supervised Machine Learning algorithm that helps fundamentally in binary classification (separating discreet values).
 
 
 ### What is Logistic Regression?
